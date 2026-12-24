@@ -2,7 +2,7 @@
 // (TERMS_VERSION, PRIVACY_VERSION, COACH_AGREEMENT_VERSION: the versions the agree-again screens check) and from
 // scripts/legal/legalVersions.mjs (LEGAL_POSTAL_ADDRESS, LEGAL_DMCA_PHONE, LEGAL_DMCA_REGISTRATION, LEGAL_PAGE_FACTS). Do not edit by hand.
 (function () {
-  var V = {"terms":"2026-11-02","privacy":"2026-11-02","coach_agreement":"2026-11-02"};
+  var V = {"terms":"2026-11-02","privacy":"2026-11-02","coach_agreement":"2026-12-24"};
   var A = "204 37th Avenue North #106, Saint Petersburg, FL 33704";
   var D = {"phone":"(813) 641-4662","registration":"DMCA-1070278"};
   var F = {"backup":"7","posthog":"1 year","grievance":"Jamie Spanier","sentry":"30"};
